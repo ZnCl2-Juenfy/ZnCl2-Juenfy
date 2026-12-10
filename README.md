@@ -7,14 +7,14 @@
 
 ### 📌 关于我
 - 👋 你好，我是 **ZnCl2-Juenfy**
-- 🇨🇳 中国 · 广东
+- 🌐 中国 · 广东
 - 💻 常用语言：`Shell` `Python` `C`
 
 <br>
 
 ### 🔧 折腾方向
-- 🪨 Linux 内核｜OpenWrt / ImmortalWrt 固件定制
-- 📶 高通 IPQ 平台｜Wi‑Fi 7（802.11be）、MLO 无线调试
+- 🪨 Linux 内核｜OpenWrt / ImmortalWrt 固件编译
+- 📶 高通 IPQ 平台｜Wi‑Fi 7（802.11be）、无线调试
 - 📱 Android｜KernelSU、RRO、设备调校、逆向探索
 - 💾 存储与启动｜eMMC / CDT / UBI、分区、启动链排错
 - 🌐 网络｜防火墙、IPv6、FullCone、路由与崩溃日志调试
