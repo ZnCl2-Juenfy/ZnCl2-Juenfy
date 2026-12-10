@@ -36,3 +36,9 @@
 - Xiaomi 17 Pro
 
 <br>
+### 🔗 社交链接
+ <div align="left">
+   <a href="https://www.coolapk.com/u/31537720">
+     <img src="https://img.shields.io/badge/CoolApk‑酷安-00C350?style=flat‑square&logo=android&logoColor=white"/>
+   </a>
+ </div>
