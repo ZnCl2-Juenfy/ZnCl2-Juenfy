@@ -7,7 +7,7 @@
 
 ### 📌 关于我
 - 👋 你好，我是 **ZnCl2-Juenfy**
-- 🌐 中国 · 广东｜华为在职
+- 🌐 中国 · 广东｜**HUAWEI**
 - 💻 常用语言：`Shell` `Python` `C` `Java` `Kotlin` `JavaScript` `HTML` `CSS`
 
 <br>
