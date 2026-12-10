@@ -39,6 +39,6 @@
 ### 🔗 社交链接
  <div align="left">
    <a href="https://www.coolapk.com/u/31537720">
-     <img src="https://img.shields.io/badge/CoolApk‑酷安-00C350?style=flat‑square&logo=android&logoColor=white](https://static.coolapk.com/static/web/v8/images/header-logo.png"/>
+     <img src="https://static.coolapk.com/static/web/v8/images/header-logo.png"/>
    </a>
  </div>
