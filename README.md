@@ -1,24 +1,38 @@
-# Welcome to my homepage!
+<div align="center">
+  <h1>欢迎来到我的主页 ✦</h1>
+  <p>底层折腾爱好者｜内核 · 无线 · 嵌入式</p>
+</div>
 
-- 👋 Hi, I'm ZnCl2
-- 🇨🇳 A tech enthusiast from China
-- 💻 Languages I mess with: Shell, Python, C
+<br>
 
-## Areas I tinker with
-- Linux kernel & OpenWrt / ImmortalWrt
-- Qualcomm IPQ platform, WiFi 7 (802.11be)
-- Android, KernelSU, device reverse & tuning
-- Network, router debugging, EMMC/CDT/UBI stuff
+### 📌 关于我
+- 👋 你好，我是 **ZnCl2-Juenfy**
+- 🇨🇳 来自国内的技术爱好者
+- 💻 常用语言：`Shell` `Python` `C`
 
-## Working environment
+<br>
 
+### 🔧 折腾方向
+- 🪨 Linux 内核｜OpenWrt / ImmortalWrt 固件定制
+- 📶 高通 IPQ 平台｜Wi‑Fi 7（802.11be）、MLO 无线调试
+- 📱 Android｜KernelSU、RRO、设备调校、逆向探索
+- 💾 存储与启动｜eMMC / CDT / UBI、分区、启动链排错
+- 🌐 网络｜防火墙、IPv6、FullCone、路由与崩溃日志调试
 
+<br>
 
+### 🖥️ 工作环境
+<div align="left">
+  <img src="https://img.shields.io/badge/Windows_10_LTSC-0078D6?style=flat-square&logo=windows&logoColor=white" />
+  <img src="https://img.shields.io/badge/Ubuntu_24.04-E95420?style=flat-square&logo=ubuntu&logoColor=white" />
+  <img src="https://img.shields.io/badge/Android-34A853?style=flat-square&logo=android&logoColor=white" />
+</div>
 
-## My devices
-- I5-13600K
-- ThinkPad X230
-- JDCloud BE6500 (RE-CS-06)
+<br>
+
+### 🛠️ 手头设备
+- ASUS PC i5-13600K 
+- JDCould/Xiami BE6500
 - Xiaomi 17 Pro
 
-> Mostly doing low-level debugging, wireless stack test, custom kernel & module validation.
+<br>
