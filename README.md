@@ -7,7 +7,7 @@
 
 ### 📌 关于我
 - 👋 你好，我是 **ZnCl2-Juenfy**
-- 🇨🇳 中国 · 广东｜华为在职
+- 🌐 中国 · 广东｜HUAWEI
 - 💻 常用语言：`Shell` `Python` `C` `Java` `Kotlin` `JavaScript` `HTML` `CSS`
 
 <br>
@@ -32,12 +32,13 @@
 <br>
 
 ### 🛠️ 手头设备
-- ASUS 台式主机 i5‑13600K（开发与性能测试主机）
-- 联想小新 Pro14 2021 IHU（便携开发本）
-- J1900 低功耗小主机（服务部署、长期压力测试）
-- JDCloud 京东云 BE6500（IPQ5332，Wi‑Fi7 无线调试平台）
-- Xiaomi 17 Pro（主力调试机，视频/无线/内核验证）
-- Xiaomi 13 Pro（旧版平台内核、ROM 移植、模块适配测试）
+- ASUS 台式主机 i5‑13600K
+- 联想小新 Pro14 2021 IHU
+- J1900 低功耗小主机
+- 小米BE6500 + 京东云赵云BE6500
+- Xiaomi 17 Pro
+- Xiaomi 13 Pro
+- 小米Play、红米Note12 5G
 
 <br>
 
