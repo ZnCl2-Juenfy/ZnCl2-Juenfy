@@ -7,7 +7,7 @@
 
 ### 📌 关于我
 - 👋 你好，我是 **ZnCl2-Juenfy**
-- 🌐 中国 · 广东｜HUAWEI
+- 🌐 中国 · 广东｜华为在职
 - 💻 常用语言：`Shell` `Python` `C` `Java` `Kotlin` `JavaScript` `HTML` `CSS`
 
 <br>
@@ -45,7 +45,7 @@
 ### 🔗 社交链接
 <div align="left">
    <a href="https://www.coolapk.com/u/31537720">
-     <img src="https://img.shields.io/badge/CoolApk-酷安-00C350?style=flat-square" />
+     <img src="https://img.shields.io/badge/CoolApk-ZnCl2NaN-00C350?style=flat-square" />
    </a>
    <a href="https://t.me/ZnCl2_Juenfy">
      <img src="https://img.shields.io/badge/Telegram-ZnCl2_Juenfy-26A5E4?style=flat-square" />
