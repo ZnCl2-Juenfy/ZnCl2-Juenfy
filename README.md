@@ -23,10 +23,10 @@
 
 ### 🖥️ 工作环境
 <div align="left">
-  <img src="https://img.shields.io/badge/Windows_10_LTSC-0078D6?style=flat-square&logo=windows&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ubuntu_24.04-E95420?style=flat-square&logo=ubuntu&logoColor=white" />
-  <img src="https://img.shields.io/badge/Android-34A853?style=flat-square&logo=android&logoColor=white" />
-</div>
+   <img src="https://img.shields.io/badge/Windows_11-0078D6?style=flat-square&logo=windows&logoColor=white" />
+   <img src="https://img.shields.io/badge/Ubuntu_24.04-E95420?style=flat-square&logo=ubuntu&logoColor=white" />
+   <img src="https://img.shields.io/badge/Android_17-34A853?style=flat-square&logo=android&logoColor=white" />
+ </div>
 
 <br>
 
